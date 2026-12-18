@@ -50,6 +50,7 @@ Mi experiencia previa en otros sectores ha reforzado mi responsabilidad, adaptab
 
 | Proyecto | Descripción | Tecnologías |
 |:---|:---|:---|
+| [Box Fall — Google Play](https://play.google.com/store/apps/details?id=net.pedromonedero.boxfall&hl=es) | Participé en este proyecto; el juego está disponible en Google Play. | Android |
 | [Pong Game](https://github.com/rodriperezminguez-alt/pong-game) | Juego clásico de Pong construido como proyecto web. | HTML, CSS, JavaScript |
 | [Todo List App](https://github.com/rodriperezminguez-alt/todo-list-app) | Aplicación de tareas con almacenamiento local. | JavaScript |
 | [Weather App](https://github.com/rodriperezminguez-alt/weather-app) | Panel meteorológico que consulta datos desde una API pública. | JavaScript, API |
