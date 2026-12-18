@@ -1,16 +1,63 @@
-## Hi there 👋
+# 👋 Hi, I'm Rodrigo Perez
 
-<!--
-**rodriperezminguez-alt/rodriperezminguez-alt** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 💻 Junior Web Developer | DAW Student
 
-Here are some ideas to get you started:
+📍 Benicàssim, Castellón, Spain 🇪🇸
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a first-year Web Application Development (DAW) student, passionate about technology and software development.
+
+I'm currently building my programming skills and working on academic projects to improve my knowledge and gain practical experience.
+
+I also have previous work experience in other sectors, which has helped me develop adaptability, responsibility, teamwork and the ability to work under different conditions.
+
+My goal is to grow as a developer and find my first professional opportunity in the IT industry.
+
+---
+
+## 🚀 About Me
+
+- 🎓 Currently studying 1st year of Web Application Development (DAW).
+- 💻 Interested in web development and software programming.
+- 📚 Continuously learning new technologies.
+- 🛠️ Building projects through academic work and personal practice.
+- 🤝 Previous work experience in other sectors.
+- 🎯 Looking for my first professional opportunity in IT.
+
+## 🛠️ Technologies & Tools
+
+### Programming Languages
+- Python
+- JavaScript
+- C++
+
+### Web Development
+- HTML5
+- CSS3
+
+### Tools
+- GitHub
+
+## 📂 My Projects
+
+I'm currently developing my programming skills through academic projects.
+
+More projects and personal developments will be added to this profile as I continue learning.
+
+## 🎯 My Goals
+
+- Improve my programming skills.
+- Develop real-world web applications.
+- Learn new technologies and tools.
+- Collaborate with other developers.
+- Start my professional career in software development.
+
+## 📫 Contact Me
+
+- 📧 Email: rodriperezminguez@gmail.com
+- 📍 Location: Benicàssim, Spain
+
+---
+
+⭐ *Thanks for visiting my GitHub profile!*
+
+I'm always learning, improving and looking forward to new opportunities.
