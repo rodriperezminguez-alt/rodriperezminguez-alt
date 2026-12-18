@@ -55,6 +55,7 @@ More projects and personal developments will be added to this profile as I conti
 
 - 📧 Email: rodriperezminguez@gmail.com
 - 📍 Location: Benicàssim, Spain
+- 📱 Phone: +34 679 17 05 04
 
 ---
 
