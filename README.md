@@ -21,6 +21,16 @@ Mi experiencia previa en otros sectores ha reforzado mi responsabilidad, adaptab
 
 ---
 
+<h2 align="center">📄 Currículum</h2>
+
+<div align="center">
+
+[![Ver currículum](https://img.shields.io/badge/Ver%20curr%C3%ADculum-PDF-7c3aed?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](./assets/Curriculum-Rodrigo-Perez.pdf)
+
+</div>
+
+---
+
 <h2 align="center">🧰 Tecnologías</h2>
 
 <div align="center">
