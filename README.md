@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&section=header&text=Rodrigo%20Perez&fontSize=48&fontColor=ffffff&color=0:0f172a,50:312e81,100:7c3aed&desc=Junior%20Web%20Developer%20%7C%20Estudiante%20DAW&descAlignY=72&descSize=18&animation=fadeIn" width="100%" alt="Banner de Rodrigo Perez" />
+  <img src="./assets/profile-banner.svg" width="100%" alt="Banner de Rodrigo Perez" />
 </div>
 
 # Hola, soy Rodrigo Perez
