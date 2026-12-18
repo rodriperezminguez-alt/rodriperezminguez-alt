@@ -2,7 +2,7 @@
   <img src="./assets/profile-banner.svg" width="100%" alt="Banner de Rodrigo Perez" />
 </div>
 
-# Hola, soy Rodrigo Perez
+# ✨ Sobre mí
 
 **Desarrollador web junior y estudiante de Desarrollo de Aplicaciones Web (DAW)**  
 Benicàssim, Castellón · España
@@ -14,14 +14,14 @@ Mi experiencia previa en otros sectores ha reforzado mi responsabilidad, adaptab
 <div align="center">
 
 [![GitHub followers](https://img.shields.io/github/followers/rodriperezminguez-alt?style=for-the-badge&logo=github&color=7c3aed)](https://github.com/rodriperezminguez-alt)
-[![GitHub stars](https://img.shields.io/badge/dynamic/json?style=for-the-badge&logo=github&label=Repositorios&query=%24.public_repos&url=https%3A%2F%2Fapi.github.com%2Fusers%2Frodriperezminguez-alt&color=312e81)](https://github.com/rodriperezminguez-alt?tab=repositories)
+[![Repositorios](https://img.shields.io/badge/dynamic/json?style=for-the-badge&logo=github&label=Repositorios&query=%24.public_repos&url=https%3A%2F%2Fapi.github.com%2Fusers%2Frodriperezminguez-alt&color=312e81)](https://github.com/rodriperezminguez-alt?tab=repositories)
 [![Location](https://img.shields.io/badge/Benic%C3%A0ssim-Espa%C3%B1a-0f172a?style=for-the-badge&logo=googlemaps&logoColor=white)](https://www.google.com/maps/search/Benicassim+Spain)
 
 </div>
 
 ---
 
-## Tecnologias
+<h2 align="center">🧰 Tecnologías</h2>
 
 <div align="center">
 
@@ -29,41 +29,41 @@ Mi experiencia previa en otros sectores ha reforzado mi responsabilidad, adaptab
 
 </div>
 
-| Area | Tecnologias |
+| Área | Tecnologías |
 |:---|:---|
 | Desarrollo web | HTML5, CSS3, JavaScript |
-| Programacion | Java, Python, C++ |
+| Programación | Java, Python, C++ |
 | Herramientas | Git, GitHub |
 
 ---
 
-## Sobre mi
+<h2 align="center">👨‍💻 Un poco sobre mí</h2>
 
 - Estudiante de primer curso de Desarrollo de Aplicaciones Web.
 - Interesado en el desarrollo frontend, backend y aplicaciones multiplataforma.
-- Aprendizaje continuo mediante ejercicios, proyectos academicos y practica personal.
+- Aprendizaje continuo mediante ejercicios, proyectos académicos y práctica personal.
 - Buscando colaborar, aprender de otros desarrolladores y dar el paso al mundo profesional.
 
 ---
 
-## Proyectos destacados
+<h2 align="center">🚀 Proyectos destacados</h2>
 
-| Proyecto | Descripcion | Tecnologias |
+| Proyecto | Descripción | Tecnologías |
 |:---|:---|:---|
-| [Pong Game](https://github.com/rodriperezminguez-alt/pong-game) | Juego clasico de Pong construido como proyecto web. | HTML, CSS, JavaScript |
-| [Todo List App](https://github.com/rodriperezminguez-alt/todo-list-app) | Aplicacion de tareas con almacenamiento local. | JavaScript |
-| [Weather App](https://github.com/rodriperezminguez-alt/weather-app) | Panel meteorologico que consulta datos desde una API publica. | JavaScript, API |
-| [Estructuras](https://github.com/rodriperezminguez-alt/Estructuras) | Ejercicios y practicas de estructuras con Java. | Java |
+| [Pong Game](https://github.com/rodriperezminguez-alt/pong-game) | Juego clásico de Pong construido como proyecto web. | HTML, CSS, JavaScript |
+| [Todo List App](https://github.com/rodriperezminguez-alt/todo-list-app) | Aplicación de tareas con almacenamiento local. | JavaScript |
+| [Weather App](https://github.com/rodriperezminguez-alt/weather-app) | Panel meteorológico que consulta datos desde una API pública. | JavaScript, API |
+| [Estructuras](https://github.com/rodriperezminguez-alt/Estructuras) | Ejercicios y prácticas de estructuras con Java. | Java |
 
 > Estoy ampliando mi portafolio con nuevos proyectos a medida que adquiero conocimientos y experiencia.
 
 ---
 
-## GitHub Analytics
+<h2 align="center">📊 Mi actividad en GitHub</h2>
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=rodriperezminguez-alt&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="Estadisticas de GitHub" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rodriperezminguez-alt&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Lenguajes mas usados" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=rodriperezminguez-alt&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="Estadísticas de GitHub" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rodriperezminguez-alt&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Lenguajes más usados" />
 </div>
 
 <div align="center">
@@ -72,7 +72,7 @@ Mi experiencia previa en otros sectores ha reforzado mi responsabilidad, adaptab
 
 ---
 
-## Objetivos
+<h2 align="center">🎯 En qué estoy trabajando</h2>
 
 - Consolidar HTML, CSS y JavaScript.
 - Crear aplicaciones web completas y funcionales.
@@ -82,7 +82,7 @@ Mi experiencia previa en otros sectores ha reforzado mi responsabilidad, adaptab
 
 ---
 
-## Contacto
+<h2 align="center">📬 Hablemos</h2>
 
 <div align="center">
 
@@ -92,5 +92,5 @@ Mi experiencia previa en otros sectores ha reforzado mi responsabilidad, adaptab
 </div>
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:0f172a,50:312e81,100:7c3aed" width="100%" alt="Pie decorativo" />
+  <sub>✨ Gracias por visitar mi perfil · Siempre aprendiendo, siempre construyendo ✨</sub>
 </div>
